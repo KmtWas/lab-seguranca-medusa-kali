@@ -248,7 +248,7 @@ SUCCESS (ADMIN\$ - Access Allowed)
 
 ## 11. Evidências
 
-As capturas de tela dos testes e resultados estão organizadas na pasta `images/` deste repositório.
+As capturas de tela dos testes e resultados estão anexadas diretamente nas respectivas seções deste documento.
 
 ---
 
